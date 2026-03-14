@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+<link rel="stylesheet" href="input.css">
+<script src="example.js" defer></script>
+</head>
+
+<body class="m-0 p-0 box-border font-sans bg-gray-100 flex justify-center items-center h-screen">
+
+<div class="bg-white rounded-xl shadow-lg p-5 w-[300px] text-center">
+
+<h1 class="text-2xl mb-5 font-bold text-blue-600">TypeScript Calculator</h1>
+
+<input
+type="text"
+id="display"
+disabled
+class="w-full h-12 text-3xl text-right px-3 mb-5
+border border-gray-300 rounded-lg
+bg-gray-50"
+/>
+
+<div id="buttons" class="grid grid-cols-4 gap-2.5">
+
+<!-- Numbers -->
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">1</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">2</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">3</button>
+<button class="operator bg-blue-500 text-white hover:bg-blue-600 p-3 rounded-lg font-bold">+</button>
+
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">4</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">5</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">6</button>
+<button class="operator bg-blue-500 text-white hover:bg-blue-600 p-3 rounded-lg font-bold">-</button>
+
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">7</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">8</button>
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">9</button>
+<button class="operator bg-blue-500 text-white hover:bg-blue-600 p-3 rounded-lg font-bold">*</button>
+
+<button class="number bg-gray-200 hover:bg-gray-300 p-3 rounded-lg font-bold">0</button>
+
+<button class="clear bg-red-500 text-white hover:bg-red-600 p-3 rounded-lg font-bold">
+C
+</button>
+
+<button class="equals col-span-2 bg-green-500 text-white hover:bg-green-600 p-3 rounded-lg font-bold">
+=
+</button>
+
+<button class="operator bg-blue-500 text-white hover:bg-blue-600 p-3 rounded-lg font-bold">
+/
+</button>
+
+</div>
+</div>
+
+</body>
+</html>
